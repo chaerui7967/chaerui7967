@@ -13,7 +13,7 @@
 
 <table align="center">
 <tr><th align="left">Period</th><th align="left">Role</th><th align="left">Organization</th></tr>
-<tr><td>2026 – present <sub>(계산중..)</sub></td><td>Data Analyst, Cyber Investigation Support Team</td><td>National Election Commission</td></tr>
+<tr><td>2026 – present <sub>(1개월차)</sub></td><td>Data Analyst, Cyber Investigation Support Team</td><td>National Election Commission</td></tr>
 <tr><td>2021 – 2025 <sub>(3년 7개월)</sub></td><td>Software Engineer, R&amp;D (Assistant Manager)</td><td>bogonets</td></tr>
 </table>
 
@@ -23,9 +23,9 @@
 
 <table align="center">
 <tr><th></th><th align="left">Education</th></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23e8c887"/></td><td>B.S. Industrial Engineering <sub>(Minor: Computer Engineering)</sub></td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23e8c887"/></td><td>B.S. Computer Engineering</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:book-open.svg?color=%23e8c887"/></td><td>K-Digital Data Scientist &amp; Data Engineering</td></tr>
+<tr><td><img width="18" src="assets/icons/graduation-cap.svg"/></td><td>B.S. Industrial Engineering <sub>(Minor: Computer Engineering)</sub></td></tr>
+<tr><td><img width="18" src="assets/icons/graduation-cap.svg"/></td><td>B.S. Computer Engineering</td></tr>
+<tr><td><img width="18" src="assets/icons/book-open.svg"/></td><td>K-Digital Data Scientist &amp; Data Engineering</td></tr>
 </table>
 
 <br>
@@ -34,13 +34,13 @@
 
 <table align="center">
 <tr><th></th><th align="left">Certification</th><th align="left">Issuer</th><th align="left">Year</th></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%23e8c887"/></td><td>빅데이터분석기사 <sub>(Big Data Analytics Engineer)</sub></td><td>한국데이터산업진흥원</td><td>2026</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:landmark.svg?color=%23e8c887"/></td><td>한국사능력검정 1급</td><td>국사편찬위원회</td><td>2025</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:database.svg?color=%23e8c887"/></td><td>SQLD</td><td>한국데이터산업진흥원</td><td>2024</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:cpu.svg?color=%23e8c887"/></td><td>정보처리기사</td><td>한국산업인력공단</td><td>2021</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:line-chart.svg?color=%23e8c887"/></td><td>ADsP</td><td>한국데이터산업진흥원</td><td>2020</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:monitor.svg?color=%23e8c887"/></td><td>컴퓨터활용능력 1급</td><td>대한상공회의소</td><td>2020</td></tr>
-<tr><td><img width="18" src="https://api.iconify.design/lucide:settings.svg?color=%23e8c887"/></td><td>품질경영기사</td><td>한국산업인력공단</td><td>2020</td></tr>
+<tr><td><img width="18" src="assets/icons/bar-chart.svg"/></td><td>빅데이터분석기사 <sub>(Big Data Analytics Engineer)</sub></td><td>한국데이터산업진흥원</td><td>2026</td></tr>
+<tr><td><img width="18" src="assets/icons/landmark.svg"/></td><td>한국사능력검정 1급</td><td>국사편찬위원회</td><td>2025</td></tr>
+<tr><td><img width="18" src="assets/icons/database.svg"/></td><td>SQLD</td><td>한국데이터산업진흥원</td><td>2024</td></tr>
+<tr><td><img width="18" src="assets/icons/cpu.svg"/></td><td>정보처리기사</td><td>한국산업인력공단</td><td>2021</td></tr>
+<tr><td><img width="18" src="assets/icons/line-chart.svg"/></td><td>ADsP</td><td>한국데이터산업진흥원</td><td>2020</td></tr>
+<tr><td><img width="18" src="assets/icons/monitor.svg"/></td><td>컴퓨터활용능력 1급</td><td>대한상공회의소</td><td>2020</td></tr>
+<tr><td><img width="18" src="assets/icons/settings.svg"/></td><td>품질경영기사</td><td>한국산업인력공단</td><td>2020</td></tr>
 </table>
 
 <br>
