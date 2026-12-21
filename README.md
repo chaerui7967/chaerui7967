@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1a2e,100:16213e&height=140&section=header&text=Gil-ho%20Chae&fontColor=e8c887&fontSize=38&fontAlignY=45&desc=Data%20Analyst,%20Cyber%20Investigation%20Division%20·%20NEC&descAlignY=68&descColor=9a9a9a&fontAlign=50&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1a1a2e,100:16213e&height=140&section=header&text=Gil-ho%20Chae&fontColor=e8c887&fontSize=38&fontAlignY=45&desc=IT%20Specialist,%20Healthcare%20Data%20·%20KHIS&descAlignY=68&descColor=9a9a9a&fontAlign=50&animation=fadeIn" width="100%"/>
 </p>
 
 <p align="center">
@@ -13,8 +13,9 @@
 
 <table align="center">
 <tr><th align="left">Period</th><th align="left">Role</th><th align="left">Organization</th></tr>
-<tr><td>2026 – present <sub>(3개월차)</sub></td><td>Data Analyst, Cyber Investigation Support Team</td><td>National Election Commission</td></tr>
-<tr><td>2021 – 2025 <sub>(3년 7개월)</sub></td><td>Software Engineer, R&amp;D (Assistant Manager)</td><td>bogonets</td></tr>
+<tr><td>2026.12 – present</td><td>IT Specialist (Mid-level), Healthcare Data Utilization <sub>(전산 중급기술자 · 보건의료데이터 활용 활성화)</sub></td><td>Korea Health Information Service <sub>(한국보건의료정보원)</sub></td></tr>
+<tr><td>2026.07 – 2026.12 <sub>(5개월)</sub></td><td>Data Analyst, Cyber Investigation Support Team</td><td>National Election Commission <sub>(중앙선거관리위원회)</sub></td></tr>
+<tr><td>2021.11 – 2025.06 <sub>(3년 7개월)</sub></td><td>Software Engineer, R&amp;D (Assistant Manager)</td><td>bogonets <sub>(보고넷)</sub></td></tr>
 </table>
 
 <br>
