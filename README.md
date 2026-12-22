@@ -13,9 +13,9 @@
 
 <table align="center">
 <tr><th align="left">Period</th><th align="left">Role</th><th align="left">Organization</th></tr>
-<tr><td>2026.12 – present</td><td align="center">IT Specialist (Mid-level), Healthcare Data Utilization <br><sub>(전산 중급기술자 · 보건의료데이터 활용 활성화)</sub></td><td>Korea Health Information Service <sub>(한국보건의료정보원)</sub></td></tr>
-<tr><td>2026.07 – 2026.12 <sub>(5개월)</sub></td><td align="center">Data Analyst, Cyber Investigation Support Team <br><sub>(데이터분석요원)</sub></td><td>National Election Commission <sub>(중앙선거관리위원회)</sub></td></tr>
-<tr><td>2021.11 – 2025.06 <sub>(3년 7개월)</sub></td><td align="center">Software Engineer, R&amp;D (Assistant Manager) <br><sub>(소프트웨어 개발자)</sub></td><td>bogonets <sub>(보고넷)</sub></td></tr>
+<tr><td>2026.12 – present</td><td align="center">IT Specialist (Mid-level), Healthcare Data Utilization <br><sub>(전산 중급기술자 · 보건의료데이터 활용 활성화)</sub></td><td>Korea Health Information Service <br><sub>(한국보건의료정보원)</sub></td></tr>
+<tr><td>2026.07 – 2026.12 <br><sub>(5개월)</sub></td><td align="center">Data Analyst, Cyber Investigation Support Team <br><sub>(데이터분석요원)</sub></td><td>National Election Commission <br><sub>(중앙선거관리위원회)</sub></td></tr>
+<tr><td>2021.11 – 2025.06<br><sub>(3년 7개월)</sub></td><td align="center">AI Software Engineer<br><sub>(R&amp;D · Assistant Manager)</sub></td><td>bogonets <br><sub>(보고넷)</sub></td></tr>
 </table>
 
 <br>
